@@ -1,3 +1,4 @@
+### This page is from https://enginius.tistory.com/734
 
 ### 111-dim observation space
 z (height) of the Torso -> 1
@@ -32,3 +33,4 @@ np.square(np.clip(self.sim.data.cfrc_ext, -1, 1)))
 survive_reward = 1.0
  reward = forward_reward - ctrl_cost - contact_cost + survive_reward
 ```
+: x-directional displacement - sum of squred torques - contact penalty + ..constant? 

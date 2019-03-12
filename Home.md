@@ -2,6 +2,6 @@ OpenAI gym
 
 Observation space
 
- | Continuous | Discrete
+&nbsp; | Continuous | Discrete
 ---|---|---
 Data Type | Box | Discrete

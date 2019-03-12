@@ -1,6 +1,6 @@
 OpenAI gym
 
-Observation space
+Observation / Action space
 
 &nbsp; | Continuous | Discrete
 ---|---|---
